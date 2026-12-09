@@ -17,5 +17,5 @@ The Havoc Boss trigger mod uses code from the Strikemap and the Respawn Rewind m
 | big_e_protects | it shows a Holy Revenant status icon with position, size and opacity settings. Also shows Crusher and Maul charge cooldowns and the Zealot undying with a border around the passive. |
 | i_wanna_see_2 | a “disable while playing Psyker” toggle, a flamer sound volume slider, and colour and brightness settings for the Psyker shield floor radius. |
 | inventory_crafting | adds Hadron crafting buttons to the inventory plus Quick Mastery, which buys weapons from Brunt’s Armoury to level mastery. |
-| ovenproof_scoreboard_plugin | Adds a “toughness shared” scoreboard row, using an estimate adapted from Overflow Meter so that mod isn’t required. |
+| Discord Transmission | Lets you Have your on discord talking friends pop up on the right side of your screen as transmission incoming |
 | pingsmokelocation | automatically pings where the Veteran’s smoke grenade lands or explodes. |
